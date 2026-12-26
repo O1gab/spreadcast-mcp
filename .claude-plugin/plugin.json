@@ -1,0 +1,20 @@
+{
+  "name": "spreadcast",
+  "displayName": "Spreadcast",
+  "version": "1.0.0",
+  "description": "Write, design and schedule branded social media posts in your Spreadcast account.",
+  "author": {
+    "name": "Spreadcast",
+    "email": "contact@spreadcast.app",
+    "url": "https://spreadcast.app"
+  },
+  "homepage": "https://spreadcast.app/mcp",
+  "repository": "https://github.com/O1gab/spreadcast-mcp",
+  "license": "MIT",
+  "keywords": ["social-media", "scheduling", "marketing", "carousel", "mcp"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://spreadcast.app/docs/connect-ai-assistant",
+  "supportUrl": "https://spreadcast.app/mcp#faq",
+  "privacyPolicyUrl": "https://spreadcast.app/privacy",
+  "termsOfServiceUrl": "https://spreadcast.app/terms"
+}

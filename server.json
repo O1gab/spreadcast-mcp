@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.spreadcast/mcp",
+  "title": "Spreadcast",
+  "description": "Create branded social media posts and carousels, then schedule and publish them from AI chat.",
+  "version": "1.0.0",
+  "websiteUrl": "https://spreadcast.app/mcp",
+  "icons": [
+    {
+      "src": "https://spreadcast.app/logo-mark-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spreadcast.app/api/mcp"
+    }
+  ]
+}

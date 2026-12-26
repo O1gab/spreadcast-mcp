@@ -1,0 +1,15 @@
+{
+  "name": "spreadcast",
+  "description": "The Spreadcast plugin for social media posts.",
+  "owner": {
+    "name": "Spreadcast",
+    "email": "contact@spreadcast.app"
+  },
+  "plugins": [
+    {
+      "name": "spreadcast",
+      "source": "./",
+      "description": "Write, design and schedule branded social media posts in your Spreadcast account."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "spreadcast": {
+      "type": "http",
+      "url": "https://spreadcast.app/api/mcp"
+    }
+  }
+}
