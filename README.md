@@ -100,6 +100,17 @@ Keep your key private. Do not commit it.
 
 Networks: Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Threads, Bluesky, Mastodon, Telegram and Discord.
 
+## What the Tools Can Send, Publish and Delete
+
+- **Publish:** `spreadcast_create_post`, `spreadcast_approve_post` and `spreadcast_retry_post` can schedule posts or publish them in public on your connected accounts. This only works if you choose **Make and Publish** when you connect.
+- **Delete:** `spreadcast_delete_post` permanently deletes drafts, scheduled posts and failed posts. It cannot be undone. Posts already published stay on the network.
+- **Change:** the update, reschedule and upload tools change your calendar and media library.
+- The tools do not make payments, and they do not change who has access to your account.
+
+## Another AI Model Writes Some of the Text
+
+The write and design tools send your request, your brand details and any pictures or video attached to the post to **Google Gemini**, an AI model run by Google. Gemini writes the captions and the words on the pictures. It does not create the pictures: those are layouts of your own colors, fonts, logo and screenshots. See the [privacy policy](https://spreadcast.app/privacy).
+
 ## You Stay in Control
 
 - **Make Drafts** saves drafts only. You approve each one in Spreadcast.
