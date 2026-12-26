@@ -1,4 +1,4 @@
-<img src="assets/logo.png" alt="Spreadcast logo" width="72">
+![Spreadcast logo](assets/logo-small.png)
 
 # Spreadcast MCP Server
 
