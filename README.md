@@ -1,5 +1,3 @@
-![Spreadcast logo](assets/logo-small.png)
-
 # Spreadcast MCP Server
 
 Write, design and schedule social media posts from Claude, ChatGPT, Cursor and other AI assistants.

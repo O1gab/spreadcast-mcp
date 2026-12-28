@@ -1,7 +1,7 @@
 {
   "name": "spreadcast",
   "displayName": "Spreadcast",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Write, design, schedule, publish and delete social media posts in your Spreadcast account. Google Gemini writes some of the text.",
   "author": {
     "name": "Spreadcast",
@@ -18,7 +18,6 @@
     "carousel",
     "mcp"
   ],
-  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://spreadcast.app/docs/connect-ai-assistant",
   "supportUrl": "https://spreadcast.app/mcp#faq",
   "privacyPolicyUrl": "https://spreadcast.app/privacy",
