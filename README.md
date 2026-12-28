@@ -4,13 +4,11 @@ Write, design and schedule social media posts from Claude, ChatGPT, Cursor and o
 
 [Spreadcast](https://spreadcast.app) is a social media scheduler and marketing automation tool. Its MCP server lets your assistant make posts in your brand, write a caption for each network, and put them on your Spreadcast calendar.
 
-This is a hosted server, so there is nothing to run yourself. This repository holds the setup guide and a Claude Code plugin. The Spreadcast app itself is not open source.
+This is a hosted server, so there is nothing to run yourself. This repository holds the Spreadcast plugin for Claude: the hosted server and one skill for planning posts. The Spreadcast app itself is not open source.
 
-```
-https://spreadcast.app/api/mcp
-```
-
-Transport: Streamable HTTP. Sign in: OAuth 2.1, or an API key. Official MCP Registry name: `app.spreadcast/mcp`.
+- Server address: [spreadcast.app/api/mcp](https://spreadcast.app/api/mcp)
+- Transport: Streamable HTTP
+- Sign in: OAuth 2.1 with your Spreadcast account
 
 ## What You Can Ask
 
@@ -23,52 +21,7 @@ Transport: Streamable HTTP. Sign in: OAuth 2.1, or an API key. Official MCP Regi
 
 You need a Spreadcast account. [Start free](https://spreadcast.app/start).
 
-### Claude
-
-1. Open **Customize**, then **Connectors**, click **+** and choose **Add custom connector**.
-2. Name it Spreadcast and paste `https://spreadcast.app/api/mcp`.
-3. Sign in with Spreadcast and choose **Make Drafts** or **Make and Publish**.
-
-### Claude Code
-
-Add the server, then run `/mcp` and sign in:
-
-```bash
-claude mcp add --transport http spreadcast https://spreadcast.app/api/mcp
-```
-
-Or install the plugin, which adds the server and a skill for planning posts:
-
-```
-/plugin marketplace add O1gab/spreadcast-mcp
-/plugin install spreadcast@spreadcast
-```
-
-### ChatGPT
-
-1. In ChatGPT on the web, add a custom MCP server and paste the address.
-2. Choose OAuth as the sign in, then sign in with Spreadcast.
-
-ChatGPT lets custom servers save drafts and schedule on Business, Enterprise and Edu workspaces.
-
-### Cursor and Other Apps
-
-Make a key in Spreadcast under **Settings**, **AI Assistants**, then add this to your `mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "spreadcast": {
-      "url": "https://spreadcast.app/api/mcp",
-      "headers": {
-        "Authorization": "Bearer YOUR_SPREADCAST_KEY"
-      }
-    }
-  }
-}
-```
-
-Keep your key private. Do not commit it.
+When you connect, sign in with Spreadcast and choose **Make Drafts** or **Make and Publish**. The [setup guide](https://spreadcast.app/docs/connect-ai-assistant) has the steps for Claude, Claude Code, ChatGPT, Cursor and other apps.
 
 ## Tools
 
@@ -113,7 +66,7 @@ The write and design tools send your request, your brand details and any picture
 
 - **Make Drafts** saves drafts only. You approve each one in Spreadcast.
 - **Make and Publish** also lets the assistant schedule and publish.
-- Your assistant never sees your social media passwords.
+- Your assistant never sees the logins of your social media accounts.
 - Remove a connection any time under **Settings**, **AI Assistants**. It stops working at once.
 
 ## Plans
@@ -124,9 +77,8 @@ Every plan can design posts and save drafts. The first 3 published posts are fre
 
 - [Connect an assistant](https://spreadcast.app/docs/connect-ai-assistant)
 - [Tools reference](https://spreadcast.app/docs/mcp-tools)
-- [API keys](https://spreadcast.app/docs/api-keys)
 - Email: contact@spreadcast.app
 
 [Privacy](https://spreadcast.app/privacy) · [Terms](https://spreadcast.app/terms)
 
-The files in this repository are under the [MIT License](LICENSE). The Spreadcast service has its own [terms](https://spreadcast.app/terms).
+The files in this repository are under the MIT License. The Spreadcast service has its own [terms](https://spreadcast.app/terms).
